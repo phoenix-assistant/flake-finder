@@ -238,6 +238,12 @@ Environment variables respected during `ci ingest`:
 
 ---
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
 ## License
 
 MIT © PhoenixAI Hub

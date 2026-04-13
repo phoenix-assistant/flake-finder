@@ -1,23 +1,35 @@
 ---
 name: Bug Report
-about: Something isn't working as expected
-title: '[bug] '
+about: Report a bug or unexpected behavior
+title: '[BUG] '
 labels: bug
 assignees: ''
 ---
 
-## Describe the bug
-A clear description of what the bug is.
+## Describe the Bug
 
-## Steps to reproduce
-1. Run `flake-finder ...`
+A clear and concise description of what the bug is.
+
+## Steps to Reproduce
+
+1. Run `...`
 2. See error
 
-## Expected behavior
+## Expected Behavior
+
 What you expected to happen.
 
+## Actual Behavior
+
+What actually happened. Include the full error output if applicable.
+
 ## Environment
-- Node.js version:
-- OS:
-- flake-finder version:
-- Test framework (Jest/pytest/JUnit):
+
+- OS: [e.g. macOS 14, Ubuntu 22.04]
+- Node.js: [e.g. 20.11.0] (`node --version`)
+- Tool version: (`npx <tool> --version`)
+- Shell: [e.g. zsh, bash]
+
+## Additional Context
+
+Any other context, screenshots, or logs.
